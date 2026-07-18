@@ -1,0 +1,5 @@
+employeeId,name,email,password,phone,department,designation,salary,joiningDate,status,role
+EMP0002,Priya Sharma,priya.sharma@ems.com,Priya@123,9876543210,Engineering,Software Engineer,650000,2024-03-15,Active,Employee
+EMP0003,Rahul Verma,rahul.verma@ems.com,Rahul@123,9876543211,Engineering,Engineering Manager,1200000,2022-06-01,Active,HR
+EMP0004,Anjali Gupta,anjali.gupta@ems.com,Anjali@123,9876543212,Marketing,Marketing Executive,500000,2023-11-20,Active,Employee
+EMP0005,Vikram Singh,vikram.singh@ems.com,Vikram@123,9876543213,Sales,Sales Associate,450000,2024-01-10,Inactive,Employee
